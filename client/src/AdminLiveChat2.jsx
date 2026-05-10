@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Send, Users, MessageCircle, Wifi, WifiOff, Trash2 } from 'lucide-react';
 
 // ─── Même URL que dans LiveChat.jsx ───────────────────────────
-const SERVER_URL = 'http://localhost:3001';
+const SERVER_URL = 'http://localhost:3000';
 // ─────────────────────────────────────────────────────────────
 
 export default function Admin() {

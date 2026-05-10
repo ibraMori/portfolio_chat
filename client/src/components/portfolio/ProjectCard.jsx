@@ -41,10 +41,16 @@ export default function ProjectCard({ project, index }) {
                     {project.description}
                 </p>
 
-                <div className="mt-5 flex items-center gap-2 text-primary text-sm font-inter font-medium">
+                <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-5 flex items-center gap-2 text-primary text-sm font-inter font-medium hover:underline"
+                >
                     <span>Voir le projet</span>
+
                     <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                </div>
+                </a>
             </div>
         </motion.div>
     );

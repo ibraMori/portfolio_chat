@@ -9,7 +9,7 @@ const __dirname = path.dirname(__filename)
 // https://vite.dev/config/
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), '')
-  const apiPort = env.PORT || '3001'
+  const apiPort = env.PORT || '3000'
 
   return {
     plugins: [react()],
@@ -19,6 +19,8 @@ export default defineConfig(({ mode }) => {
       },
     },
     server: {
+      host: "0.0.0.0",
+      port: 5174,
       proxy: {
         '/api': {
           target: `http://127.0.0.1:${apiPort}`,

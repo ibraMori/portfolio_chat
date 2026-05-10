@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { MessageCircle, X, Send } from 'lucide-react';
 
-const SERVER_URL = import.meta.env.VITE_CHAT_SERVER_URL || 'http://localhost:3001';
+const SERVER_URL = import.meta.env.VITE_CHAT_SERVER_URL || 'http://localhost:3000';
 
 export default function LiveChat() {
     const [open, setOpen] = useState(false);

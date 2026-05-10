@@ -73,8 +73,8 @@ export default function HeroSection() {
                     className="mt-12 flex items-center justify-center gap-6"
                 >
                     {[
-                        { icon: Github, href: '#', label: 'GitHub' },
-                        { icon: Linkedin, href: '#', label: 'LinkedIn' },
+                        { icon: Github, href: 'https://github.com/ibraMori', label: 'GitHub' },
+                        { icon: Linkedin, href: 'https://www.linkedin.com/in/ibrahim-moriba-camara-b93a92258/', label: 'LinkedIn' },
                         { icon: Mail, href: '#contact', label: 'Email' },
                     ].map(({ icon: Icon, href, label }) => (
                         <a

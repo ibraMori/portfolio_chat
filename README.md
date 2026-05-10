@@ -1,213 +1,266 @@
-# 🚀 Portfolio Chat App (Real-time + Video)
+# 🚀 Portfolio Professionnel & Communication Temps Réel
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Frontend-React%20%2B%20Vite-blue"  alt="FrontEnd"/>
-  <img src="https://img.shields.io/badge/Backend-Express-green"  alt="BackEnd"/>
-  <img src="https://img.shields.io/badge/Realtime-Socket.IO-black"  alt="SocketIO"/>
-  <img src="https://img.shields.io/badge/Style-Tailwind%20%2B%20shadcn/ui-38bdf8"  alt="Tailwind"/>
-  <img src="https://img.shields.io/badge/License-MIT-yellow"  alt="MIT"/>
-  <img src="https://img.shields.io/github/stars/MouradIntellij/portfolio-chat?style=social"  alt=""/>
+  <img src="https://img.shields.io/badge/Frontend-React%20%2B%20Vite-blue" alt="Frontend"/>
+  <img src="https://img.shields.io/badge/Backend-Express%20%2B%20Node.js-green" alt="Backend"/>
+  <img src="https://img.shields.io/badge/Realtime-Socket.IO-black" alt="SocketIO"/>
+  <img src="https://img.shields.io/badge/WebRTC-Video%20Conference-purple" alt="WebRTC"/>
+  <img src="https://img.shields.io/badge/Database-SQLite-lightgrey" alt="SQLite"/>
+  <img src="https://img.shields.io/badge/API-Swagger%20UI-brightgreen" alt="Swagger"/>
+  <img src="https://img.shields.io/badge/Style-Tailwind%20CSS-38bdf8" alt="Tailwind"/>
+  <img src="https://img.shields.io/badge/Docker-Enabled-2496ED" alt="Docker"/>
 </p>
 
 ---
 
-## 🌐 Live Demo
+# 📌 Description
 
- 
-👉 **GitHub** : https://github.com/MouradIntellij/portfolio_chat    
-👉 **Vercel** : https://portfolio-chat-phi.vercel.app/
+Portfolio professionnel moderne développé avec React, Node.js et Socket.IO.
 
+Le projet combine :
 
-👉 **Frontend** : https://your-demo-link.com
-👉 **API** : https://your-api-link.com
+- 🌐 Portfolio dynamique
+- 💬 Chat temps réel
+- 🎥 Vidéo conférence WebRTC
+- 🎨 Tableau blanc collaboratif
+- 🔐 API REST sécurisée avec JWT
+- 📦 Docker
+- 📄 Documentation Swagger
 
----
-
-## 📸 Screenshots
-
-### 💬 Chat en temps réel
-
-![Chat Screenshot](./screenshots/chat.png)
-
-### 🎨 Interface Portfolio
-
-![Portfolio Screenshot](./screenshots/portfolio.png)
-
-### 📱 Responsive Design
-
-![Mobile Screenshot](./screenshots/mobile.png)
+Le portfolio remplace les données statiques par une API REST professionnelle connectée à SQLite.
 
 ---
 
-## ✨ Features
+# 🌐 Liens
 
-* 💬 Chat en temps réel avec Socket.IO
-* ⚡ Communication instantanée client ↔ serveur
-* 🎨 UI moderne avec Tailwind + shadcn/ui
-* 🔔 Notifications (Telegram intégré)
-* 🎥 Prêt pour vidéo temps réel (WebRTC ready)
-* 📱 Responsive design (mobile + desktop)
-* 🧠 Formulaires avancés (React Hook Form + Zod)
-* 🎞️ Animations fluides (Framer Motion)
+👉 GitHub Portfolio :  
+https://github.com/ibraMori/portfolio_chat
 
----
+👉 LinkedIn :  
+https://www.linkedin.com/in/ibrahim-moriba-camara-b93a92258/
 
-## 🧱 Tech Stack
+👉 GitHub WelcomeCanada :  
+https://github.com/ibraMori/ProjetImplementationSysteme
 
-### Frontend
+👉 GitHub LavalifeProject :  
+https://github.com/ibraMori/LavalifeProject
 
-* React + Vite
-* Tailwind CSS
-* shadcn/ui
-* Socket.IO Client
-* React Router
-* Framer Motion
-
-### Backend
-
-* Node.js
-* Express
-* Socket.IO
-* dotenv
-* CORS
+👉 GitHub GestionBug :  
+https://github.com/ibraMori/finalProject
 
 ---
 
-## 📁 Project Structure
+# ✨ Fonctionnalités
 
-```bash id="p2xstruct"
-portfolio-chat/
+## 🌐 Portfolio
+
+- Présentation professionnelle
+- Compétences dynamiques via API
+- Projets dynamiques via SQLite
+- Responsive design
+- Animations Framer Motion
+
+## 💬 Chat Temps Réel
+
+- Socket.IO
+- Communication instantanée
+- Rooms privées
+- Dashboard administrateur
+- Notifications Telegram
+
+## 🎥 Vidéo Conférence WebRTC
+
+- Audio/vidéo temps réel
+- Communication P2P WebRTC
+- WebRTC signaling avec Socket.IO
+- Mute / unmute
+- Activation / désactivation caméra
+- Whiteboard collaboratif
+- Chat intégré dans la réunion
+- Gestion des connexions et déconnexions
+
+## 🔐 API REST
+
+- JWT Authentication
+- CRUD projets
+- Messages de contact
+- SQLite
+- Middleware erreurs
+- Validation des données
+
+## 📄 Documentation API
+
+Swagger UI intégré :
+
+```txt
+http://localhost:3000/api/docs
+
+🧱 Stack Technique
+Frontend
+React
+Vite
+Tailwind CSS
+Framer Motion
+React Router
+Socket.IO Client
+Backend
+Node.js
+Express
+Socket.IO
+SQLite
+JWT
+bcrypt
+Swagger UI
+Temps Réel
+Socket.IO
+WebRTC
+STUN servers Google
+DevOps
+Docker
+Docker Compose
+📁 Structure du Projet
+portfolio_chat/
 │
-├── client/          # React app (Vite)
-├── server/          # Express + Socket.IO
-├── screenshots/     # Images du README
-├── .env
-└── package.json
-```
+├── client/
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── portfolio/
+│   │   │   └── video/
+│   │   ├── hooks/
+│   │   ├── pages/
+│   │   └── lib/
+│
+├── server/
+│   ├── middleware/
+│   ├── routes/
+│   ├── database.sqlite
+│   ├── seed.js
+│   └── swagger.js
+│
+├── docker-compose.yml
+├── package.json
+└── README.md
+⚙️ Installation
+1. Cloner le projet
+git clone https://github.com/ibraMori/portfolio_chat.git
 
----
-
-## ⚙️ Installation
-
-```bash id="installcmd"
-git clone https://github.com/ton-username/portfolio-chat.git
-cd portfolio-chat
+cd portfolio_chat
+2. Installer les dépendances
+Racine
 npm install
-
+Frontend
 cd client
 npm install
 cd ..
-```
+🔑 Variables d’environnement
+Backend .env
+PORT=3000
 
----
+CLIENT_URL=http://localhost:5174
 
-## 🔑 Environment Variables
+JWT_SECRET=super_secret_key
 
-### Backend (`.env`)
+ADMIN_EMAIL=admin@email.com
+ADMIN_PASSWORD=admin123
 
-```env id="envback"
-PORT=3001
-CLIENT_URL=http://localhost:5173
-ADMIN_DASHBOARD_URL=http://localhost:5173/chat
-
-NOTIFY_CHANNEL=telegram
-
-TELEGRAM_BOT_TOKEN=your_token
+TELEGRAM_BOT_TOKEN=your_bot_token
 TELEGRAM_CHAT_ID=your_chat_id
-```
+Frontend client/.env
+VITE_API_URL=http://localhost:3000/api
 
----
+VITE_CHAT_SERVER_URL=http://localhost:3000
+🗄️ Base de données
 
-### Frontend (`client/.env`)
+Le projet utilise SQLite.
 
-```env id="envfront"
-VITE_CHAT_SERVER_URL=http://localhost:3001
-```
+La base est créée automatiquement :
 
----
+server/database.sqlite
+🌱 Seed de la base de données
 
-## ▶️ Run the App
+Créer les données initiales :
 
-```bash id="runcmd"
-npm run dev
-```
+npm run seed
+🐳 Docker
+Lancer les containers
+docker compose up --build
+▶️ Accès Application
+👤 Portfolio visiteur
+http://localhost:5174
+👨‍💼 Dashboard administrateur chat
+http://localhost:5174/chat
+⚙️ API REST
+http://localhost:3000
+📄 Swagger Documentation
+http://localhost:3000/api/docs
+🔑 Authentification Admin
 
-### 🔥 Runs:
+Compte administrateur par défaut :
 
-* Frontend → http://localhost:5173
-* Backend → http://localhost:3001
+Email:
+admin@email.com
 
----
+Mot de passe:
+admin123
+📡 Endpoints API Principaux
+Auth
+POST /api/auth/login
+Projects
+GET    /api/projects
+GET    /api/projects/:id
+POST   /api/projects
+PUT    /api/projects/:id
+DELETE /api/projects/:id
+Skills
+GET /api/skills
+Experiences
+GET /api/experiences
+Contact
+POST /api/contact
+GET  /api/messages
+Video Conference
+POST /api/video/rooms
+GET  /api/video/rooms/:roomId
+🎥 Architecture WebRTC
 
-## 📜 Available Scripts
+Le flux vidéo/audio utilise :
 
-```bash id="scriptscmd"
-npm run dev        # Run client + server
-npm run build      # Build frontend
-npm run preview    # Preview build
-npm run lint       # Lint project
-```
+WebRTC P2P
+Socket.IO signaling
+ICE Candidates
+STUN Google Servers
 
----
+Architecture :
 
-## 🔌 Real-time (Socket.IO)
+Navigateur A <--P2P--> Navigateur B
+        \               /
+         \ Socket.IO   /
+          \ Signaling /
+           \         /
+             Server
+🛡️ Sécurité
+JWT Authentication
+Variables d’environnement
+Routes protégées
+Middleware centralisé erreurs
+bcrypt password hashing
+📦 Déploiement
+Frontend
+Vercel
+Backend
+Render
+Railway
+VPS
+👨‍💻 Auteur
+Ibrahim Moriba Camara
 
-* Server: `http://localhost:3001`
-* Client: via `VITE_CHAT_SERVER_URL`
+Étudiant en programmation informatique
+Collège LaSalle — Montréal
 
----
+Liens
 
-## 🛡️ Security
+GitHub :
+https://github.com/ibraMori
 
-❌ Ne jamais commit :
-
-* `.env`
-* Tokens
-* Clés API
-
-✅ Utiliser :
-
-```bash id="envexample"
-.env.example
-```
-
----
-
-## 🚀 Roadmap
-
-* 🔐 Authentification (JWT)
-* 💾 Base de données (MongoDB / PostgreSQL)
-* 👥 Rooms / channels
-* 📎 Upload fichiers
-* 🎥 WebRTC vidéo live
-
----
-
-## 📦 Deployment
-
-### Frontend
-
-* Vercel / Netlify
-
-### Backend
-
-* Render / Railway / VPS
-
----
-
-## 👨‍💻 Author
-
-Développé pour un portfolio fullstack moderne avec temps réel.
-
----
-
-## ⭐ Support
-
-Si tu aimes le projet :
-👉 Laisse une ⭐ sur GitHub !
-
----
-
-## 📄 License
-
-MIT License
+LinkedIn :
+https://www.linkedin.com/in/ibrahim-moriba-camara-b93a92258/

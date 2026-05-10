@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Send, Users, MessageCircle, Wifi, WifiOff, Trash2, ArrowLeft, Clock, Globe, Hash } from 'lucide-react';
 import { io } from 'socket.io-client';
 
-const SERVER_URL = import.meta.env.VITE_CHAT_SERVER_URL || 'http://localhost:3001';
+const SERVER_URL = import.meta.env.VITE_CHAT_SERVER_URL || 'http://localhost:3000';
 
 function Avatar({ name, size = 'md' }) {
     const initials = name?.split(' ').map(w => w[0]).join('').toUpperCase().slice(0, 2) || 'V';
